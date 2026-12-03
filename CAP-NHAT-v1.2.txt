@@ -1,0 +1,5 @@
+POSE CAMERA v1.2 — GIAO DIEN CAMERA IPHONE
+Goi nay la ban cap nhat cho v1.1 da cai AI.
+Upload 5 tep index.html, style.css, ai.js, ui.js, sw.js vao thu muc goc repo Pose-Camera, commit ghi de. Khong xoa thu muc ai/ hay cac tep cu khac. Khong can tai lai AI.
+Sau khi Pages deploy, dong va mo lai PWA. Neu van thay ban cu, mo Safari tai URL Pages, tai lai trang va dong/mo lai PWA.
+Mau va AI nam tren thanh cong cu. Cham de mo bang cai dat, Xong de dong. Dong ho bat/tat dem nguoc; thay 3/5/10 giay trong AI. Mo bang cai dat huy tu chup dang cho, sau do co the bat lai trong bang AI; tu chup chi hoat dong khi dong bang.
