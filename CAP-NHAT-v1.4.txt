@@ -1,0 +1,5 @@
+POSE CAMERA v1.4 – Native Camera Style
+Ghi đè tất cả file trong ZIP lên thư mục gốc repository. Giữ nguyên ai/, icon, manifest, pose-core.js, ui.js từ v1.3.
+Zoom: chạm 1x/2x/3x; nhấn giữ hoặc kéo ngang để mở vòng xoay 1–5x; thả để thu gọn.
+Chụp liên tục: không mở review sau mỗi ảnh, ảnh lưu IndexedDB trên thiết bị; chạm thumbnail để xem, chuyển ảnh, xóa hoặc lưu từng ảnh qua menu hệ thống. Ảnh trong app có thể mất khi xóa dữ liệu website hoặc hệ điều hành dọn bộ nhớ. Không tự ghi vào Photos iOS vì PWA không có quyền PhotoKit.
+Zoom phần cứng phụ thuộc trình duyệt, zoom số dự phòng. AI và 9:16 giữ nguyên.
